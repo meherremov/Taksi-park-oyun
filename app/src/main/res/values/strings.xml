@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Taksi Parkı</string>
+    <string name="nav_map">Xəritə</string>
+    <string name="nav_market">Sifarişlər</string>
+    <string name="nav_fleet">Avtopark</string>
+    <string name="nav_hubs">Ofislər</string>
+    <string name="nav_finance">Bank</string>
+    <string name="tab_vehicles">Maşınlar</string>
+    <string name="tab_parts_store">Mağaza</string>
+    <string name="tab_drivers">Sürücülər</string>
+    <string name="tab_buy">Avtosalon</string>
+    <string name="tab_used_cars">2-ci Əl</string>
+    <string name="status_idle">XƏTDƏ (BOŞ)</string>
+    <string name="status_en_route">SİFARİŞDƏ</string>
+    <string name="status_maintenance">SERVİSDƏ</string>
+    <string name="action_find_cargo">SİFARİŞ AL</string>
+    <string name="action_repair">TƏMİR ET</string>
+    <string name="action_sell">SAT</string>
+    <string name="action_dispatch">ZONA DƏYİŞ</string>
+    <string name="action_plate">NÖMRƏ</string>
+    <string name="action_driver">SÜRÜCÜ</string>
+    <string name="cd_company_emblem">Taksi parkı emblemi</string>
+    <string name="cd_vehicle_preview">Avtomobilin görüntüsü</string>
+    <string name="cd_speed_pause">Oyunu dayandır</string>
+    <string name="cd_speed_normal">Real vaxt rejimi</string>
+    <string name="cd_speed_fast">Sürətli rejim</string>
+</resources>
